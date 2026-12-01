@@ -2,6 +2,8 @@
 
 [![CI](../../actions/workflows/ci.yml/badge.svg)](../../actions/workflows/ci.yml)
 
+**Live demo: https://service-dashboard-woad.vercel.app** · API: [`/api/summary`](https://service-dashboard-woad.vercel.app/api/summary?service=search) · [`/api/health`](https://service-dashboard-woad.vercel.app/api/health)
+
 The page an operations lead opens first thing each morning. It answers: **is anything getting worse, what does it cost, and where should I look?**
 
 Covers 30 days of usage for 8 services (`data/service-usage.json`). Built with **Next.js 16 (App Router), React 19 and TypeScript (strict mode)**.
